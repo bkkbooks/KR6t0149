@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0149/v1
+canonical_location: https://kanripo.org/bkk/KR6t0149/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0149_001.yaml, hash: 'sha256:8625ae20e65a1516c1a8c7cbb4396fa8450ff949efdf48662818a72ec32d2672'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0149_001.markers.yaml, hash: 'sha256:ddb8c560803752e634d49957cf4c27f2060aa3c3e6fa560dc78191d8b3da647a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15915
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0149_T_001-0673b14.h.1
+    span:
+    - body
+    - 0
+    - 15915
+  label: 十住心論打聞集
+  type: section
+  level: 2
+metadata:
+  title: 十住心論打聞集
+  identifiers:
+    krp: KR6t0149
+    canon: T
+    vol: '77'
+    'no': '2443'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0149.xml
+  edition:
+    short: bkk
+hash: sha256:d12c1df9d00dded510cbd8c33c315c4fdafa7676bfd407a48b9515f60c15dff8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

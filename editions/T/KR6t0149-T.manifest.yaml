@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0149/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0149/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0149_001-T.yaml, hash: 'sha256:d27202aa881f5c0db7b79306fe6a7dc561e35836e58a4b90fd1a7f2043588b9b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0149_001-T.markers.yaml, hash: 'sha256:a9e55d80930185d365d160465a1f991ef010573444effad1bab0e1b70c28e0c4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15915
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0149_T_001-0673b14.h.1
+    span:
+    - body
+    - 0
+    - 15915
+  label: 十住心論打聞集
+  type: section
+  level: 2
+metadata:
+  title: 十住心論打聞集
+  identifiers:
+    krp: KR6t0149
+    canon: T
+    vol: '77'
+    'no': '2443'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0149.xml
+  edition:
+    short: T
+hash: sha256:e2d869089a7d943e55d6813a0649a8fa87af0c8a7cd4bea22e77d4372f95e1c5
